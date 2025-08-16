@@ -1,0 +1,11 @@
+label,subject,body,from_email,reply_to,urls
+phishing,Your account is locked,We detected unusual login activity. Verify your account now: http://login-security-update.example.com ,support@secure-update.com,,http://login-security-update.example.com
+legit,Meeting reminder,Hi team, meeting at 3 PM today.,alice@company.com,, 
+phishing,Password expiry notice,Your password expires today. Reset here: http://it-helpdesk-reset.example.net ,helpdesk@it-support.co,,http://it-helpdesk-reset.example.net
+legit,Invoice attached,Please find the attached invoice for last month.,billing@vendor.com,, 
+phishing,Unusual sign-in attempt,"We've noticed a sign-in attempt from a new device. Confirm at http://secure-auth-check.example.org",security@auth-check.com,,http://secure-auth-check.example.org
+legit,Welcome to the platform,Thanks for signing up! Explore features here.,welcome@saasapp.com,, 
+phishing,Claim your reward now,Congratulations! You have won a prize. Click http://win-big-prizes.example.me ,rewards@promo-center.com,,http://win-big-prizes.example.me
+legit,Weekly newsletter,Here are your weekly updates and articles.,news@blog.com,, 
+phishing,Bank alert,Your bank account will be suspended. Verify at http://bank-verify.example.info ,alerts@secure-bank.com,,http://bank-verify.example.info
+legit,Project update,"The latest project status is on the wiki.",pm@company.com,, 
